@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "failvis-persistent-write"
+version = "1.0.0"
+description = "Failure-visibility persistent write engine with durable fault attribution"
+requires-python = ">=3.11"
+
+[tool.setuptools]
+packages = ["failvis"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
