@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "archnav"
+version = "1.0.0"
+description = "Append-only archive reader with directory local-navigation recovery"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary" }
+authors = [{ name = "archnav contributors" }]
+dependencies = []
+
+[project.scripts]
+archnav = "archnav.cli:main"
+
+[tool.setuptools]
+packages = ["archnav"]
+
+[tool.setuptools.package-data]
+archnav = ["py.typed"]
