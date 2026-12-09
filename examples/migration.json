@@ -1,0 +1,48 @@
+{
+  "source": {
+    "engine": "mysql",
+    "version": "8.0.36",
+    "features": ["shadow_read", "dual_write", "transactional_cutover"]
+  },
+  "target": {
+    "engine": "postgresql",
+    "version": "16.3",
+    "features": ["shadow_read", "dual_write", "transactional_cutover"]
+  },
+  "schema": {
+    "dataset": "orders",
+    "fields": [
+      {
+        "name": "id",
+        "logical_type": "integer",
+        "bit_width": 64
+      },
+      {
+        "name": "total",
+        "logical_type": "decimal",
+        "precision": 18,
+        "scale": 2,
+        "unit": "currency:CNY"
+      },
+      {
+        "name": "status",
+        "logical_type": "enum",
+        "enum_codes": [
+          {"code": 1, "label": "pending"},
+          {"code": 2, "label": "paid"}
+        ]
+      }
+    ]
+  },
+  "storage": {
+    "source_bytes": 1000000,
+    "extra_bytes": 250000
+  },
+  "limits": {
+    "cutover_timeout_s": 10,
+    "max_dual_write_extension_s": 300,
+    "max_extra_storage_ratio": 0.3,
+    "read_p99_limit_ms": 150,
+    "min_shadow_samples": 100
+  }
+}
