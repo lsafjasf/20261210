@@ -1,0 +1,9 @@
+[project]
+name = "safe-failover"
+version = "0.1.0"
+description = "Replication-aware failover takeover controller"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
