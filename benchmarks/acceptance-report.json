@@ -1,0 +1,87 @@
+{
+  "generated_at_unix": 1796855060.4527376,
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "cpu_count": 20
+  },
+  "criteria": {
+    "memory_limit_mib": 128.0,
+    "time_ratio_limit": 1.4,
+    "single_stream_limit_ms": 500.0
+  },
+  "campaign": {
+    "seed": 40052,
+    "legal_trials": 100,
+    "legal_restored": 100,
+    "legal_rate": 1.0,
+    "legal_failures": [],
+    "violation_trials": 100,
+    "violations_detected": 100,
+    "violation_rate": 1.0,
+    "reason_counts": {
+      "expansion_ratio": 50,
+      "terminator_length": 50
+    },
+    "violation_failures": [],
+    "passed": true
+  },
+  "timings": {
+    "output_mib": 120,
+    "output_bytes": 125829120,
+    "wire_bytes": 986897,
+    "repeats": 5,
+    "baseline_times_ms": [
+      33.64816299290396,
+      35.42676699726144,
+      34.38551100407494,
+      35.77198000130011,
+      32.88186999998288
+    ],
+    "budget_times_ms": [
+      46.403827000176534,
+      45.14628699689638,
+      44.580424000741914,
+      45.56379999849014,
+      43.11404000327457
+    ],
+    "baseline_best_ms": 32.88186999998288,
+    "budget_best_ms": 43.11404000327457,
+    "budget_max_ms": 46.403827000176534,
+    "time_ratio_best": 1.3111796866570244,
+    "baseline_output_bytes": 125829120,
+    "budget_output_bytes": 125829120
+  },
+  "memory_probe": {
+    "output_mib": 120,
+    "output_bytes": 125829120,
+    "wire_bytes": 986897,
+    "decode_ms": 150.1992479970795,
+    "peak_rss_kib": 20404,
+    "vm_hwm_kib": 19300,
+    "peak_rss_kib_reported": 19300,
+    "peak_rss_mib": 18.84765625,
+    "crc32": "88e451d9",
+    "restored_exactly": true
+  },
+  "terminator_flood": {
+    "flood_bytes": 16777216,
+    "limit": 8,
+    "crossed_markers": 9,
+    "decode_ms": 0.07686599565204233,
+    "detected": true,
+    "reason": "terminator_length",
+    "passed": true
+  },
+  "max_single_stream_ms": 150.1992479970795,
+  "gates": {
+    "legal_restoration_100_percent": true,
+    "budget_violation_identification_100_percent": true,
+    "peak_memory_within_limit": true,
+    "budget_time_ratio_within_limit": true,
+    "single_stream_within_limit": true,
+    "terminator_flood_early_rejection": true,
+    "scale_output_exact": true
+  },
+  "passed": true
+}

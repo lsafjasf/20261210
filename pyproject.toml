@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rlebudget"
+version = "1.0.0"
+description = "Per-stream budgeted run-length encoding with expansion-ratio and terminator-length guards"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Feedback Task 4-0052" }]
+dependencies = []
+
+[project.scripts]
+rlebudget = "rlebudget.cli:main"
+
+[tool.setuptools]
+packages = ["rlebudget"]
