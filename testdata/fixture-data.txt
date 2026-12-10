@@ -1,0 +1,3 @@
+rpath marker-free sampling fixture data.
+This file is read by cmd/fixture/block_calls through ordinary libc calls.
+It contains no sampler-specific markers or instrumentation.

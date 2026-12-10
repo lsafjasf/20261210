@@ -1,0 +1,352 @@
+{
+  "generated_at": "2026-12-10T01:14:57.668729+00:00",
+  "root": "/home/hj/userfeedback/uid4-0021",
+  "go_test": {
+    "rc": 0,
+    "output": "?   \trpath/cmd/rpath\t[no test files]\n?   \trpath/internal/rpath/metric\t[no test files]\nok  \trpath/internal/rpath/profile\t(cached)\n?   \trpath/internal/rpath/symbols\t[no test files]\nok  \trpath/internal/rpath/syscall\t(cached)\n?   \trpath/internal/rpath/tracer\t[no test files]\n"
+  },
+  "tracer_build": {
+    "rc": 0,
+    "stderr": ""
+  },
+  "fixture_build": {
+    "rc": 0,
+    "stderr": ""
+  },
+  "coverage": {
+    "name": "coverage",
+    "rc": 0,
+    "wall_s": 0.6314832250000109,
+    "stdout": "completed request 1/12\ncompleted request 11/12\ncompleted 12 requests\n",
+    "stderr": "",
+    "out": "/home/hj/userfeedback/uid4-0021/artifacts/rpath-acceptance/coverage",
+    "metrics": {
+      "reason": "target-exited",
+      "at": "2026-12-10T09:14:58.652076311+08:00",
+      "elapsed_ms": 622,
+      "events": 136,
+      "target_pid": 71574,
+      "target_threads": 0,
+      "target_rss_mb": 0,
+      "target_rss_delta_mb": -0.203125,
+      "sampler_cpu_percent": 4.817022215839916,
+      "sampler_rss_mb": 6.50390625,
+      "traced_threads": 0
+    },
+    "leaf_counts": {
+      "write": 15,
+      "openat": 26,
+      "read": 25,
+      "close": 26,
+      "unlink": 12,
+      "clock_nanosleep": 12,
+      "fstat": 3,
+      "mmap": 8,
+      "pread64": 2,
+      "mprotect": 3,
+      "getrandom": 1,
+      "prlimit64": 1,
+      "munmap": 1,
+      "access": 1
+    },
+    "summary": "外部调用事件总数: 136\n按入口归属:\n  - block_calls!main+0x299: calls=12 total=602834us max=50314us\n  - block_calls!write_and_remove_marker+0xcb: calls=12 total=1353us max=237us\n  - block_calls!main+0x193: calls=24 total=1121us max=94us\n  - block_calls!main+0x1c2: calls=12 total=1052us max=108us\n  - block_calls!write_and_remove_marker+0xe7: calls=12 total=942us max=176us\n  - block_calls!main+0x160: calls=12 total=903us max=134us\n  - block_calls!main+0x1b2: calls=12 total=612us max=74us\n  - block_calls!write_and_remove_marker+0xf8: calls=12 total=565us max=67us\n  - ld-linux-x86-64.so.2+0x8291: calls=3 total=220us max=87us\n  - ld-linux-x86-64.so.2+0x990a: calls=3 total=151us max=64us\n  - block_calls!main+0x316: calls=2 total=139us max=86us\n  - ld-linux-x86-64.so.2+0x9df2: calls=2 total=135us max=79us\n  - ld-linux-x86-64.so.2+0xc5d1: calls=2 total=121us max=71us\n  - ld-linux-x86-64.so.2+0x25693: calls=2 total=109us max=60us\n  - ld-linux-x86-64.so.2+0x17b78: calls=2 total=104us max=53us\n  - block_calls!_start+0x25: calls=1 total=92us max=92us\n  - ld-linux-x86-64.so.2+0x256bb: calls=1 total=88us max=88us\n  - ld-linux-x86-64.so.2+0xc7a4: calls=1 total=81us max=81us\n  - ld-linux-x86-64.so.2+0x25499: calls=1 total=73us max=73us\n  - ld-linux-x86-64.so.2+0x8eb1: calls=1 total=65us max=65us\n  - ld-linux-x86-64.so.2+0xc839: calls=1 total=64us max=64us\n  - ld-linux-x86-64.so.2+0x25543: calls=1 total=61us max=61us\n  - ld-linux-x86-64.so.2+0x5b9c: calls=1 total=59us max=59us\n  - ld-linux-x86-64.so.2+0x25682: calls=1 total=56us max=56us\n  - ld-linux-x86-64.so.2+0x21d46: calls=1 total=56us max=56us\n  - ld-linux-x86-64.so.2+0x813c: calls=1 total=55us max=55us\n  - block_calls!main+0x30a: calls=1 total=51us max=51us\n分类耗时:\n  - clock_nanosleep: calls=12 total=602834us max=50314us\n  - openat: calls=26 total=2396us max=237us\n  - close: calls=26 total=1267us max=74us\n  - read: calls=25 total=1177us max=94us\n  - write: calls=15 total=1174us max=176us\n  - unlink: calls=12 total=1052us max=108us\n  - mmap: calls=8 total=525us max=87us\n  - mprotect: calls=3 total=189us max=73us\n  - fstat: calls=3 total=165us max=64us\n  - pread64: calls=2 total=130us max=79us\n  - munmap: calls=1 total=88us max=88us\n  - prlimit64: calls=1 total=60us max=60us\n  - access: calls=1 total=56us max=56us\n  - getrandom: calls=1 total=49us max=49us\n",
+    "folded": "[vdso]+0x0;block_calls!_start;ld-linux-x86-64.so.2+0x21d46;block_calls!main;block_calls!_start+0x25;syscall:write 1\nblock_calls!_start+0x25;block_calls!main+0x160;syscall:openat 12\nblock_calls!_start+0x25;block_calls!main+0x193;syscall:read 24\nblock_calls!_start+0x25;block_calls!main+0x1b2;syscall:close 12\nblock_calls!_start+0x25;block_calls!main+0x1c2;block_calls!write_and_remove_marker+0xcb;syscall:openat 12\nblock_calls!_start+0x25;block_calls!main+0x1c2;block_calls!write_and_remove_marker+0xe7;syscall:write 12\nblock_calls!_start+0x25;block_calls!main+0x1c2;block_calls!write_and_remove_marker+0xf8;syscall:close 12\nblock_calls!_start+0x25;block_calls!main+0x1c2;syscall:unlink 12\nblock_calls!_start+0x25;block_calls!main+0x299;syscall:clock_nanosleep 12\nblock_calls!_start+0x25;block_calls!main+0x30a;syscall:fstat 1\nblock_calls!_start+0x25;block_calls!main+0x316;syscall:write 2\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x24eec;ld-linux-x86-64.so.2+0x77cc;ld-linux-x86-64.so.2+0xc5d1;syscall:mmap 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x251cf;ld-linux-x86-64.so.2+0x2e30;ld-linux-x86-64.so.2!_dl_catch_exception+0xa3;ld-linux-x86-64.so.2+0x29fd;ld-linux-x86-64.so.2+0x990a;ld-linux-x86-64.so.2+0x813c;syscall:mmap 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x251cf;ld-linux-x86-64.so.2+0x2e30;ld-linux-x86-64.so.2!_dl_catch_exception+0xa3;ld-linux-x86-64.so.2+0x29fd;ld-linux-x86-64.so.2+0x990a;ld-linux-x86-64.so.2+0x8291;syscall:mmap 3\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x251cf;ld-linux-x86-64.so.2+0x2e30;ld-linux-x86-64.so.2!_dl_catch_exception+0xa3;ld-linux-x86-64.so.2+0x29fd;ld-linux-x86-64.so.2+0x990a;ld-linux-x86-64.so.2+0x8eb1;syscall:mmap 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x251cf;ld-linux-x86-64.so.2+0x2e30;ld-linux-x86-64.so.2!_dl_catch_exception+0xa3;ld-linux-x86-64.so.2+0x29fd;ld-linux-x86-64.so.2+0x990a;syscall:close 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x251cf;ld-linux-x86-64.so.2+0x2e30;ld-linux-x86-64.so.2!_dl_catch_exception+0xa3;ld-linux-x86-64.so.2+0x29fd;ld-linux-x86-64.so.2+0x990a;syscall:fstat 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x251cf;ld-linux-x86-64.so.2+0x2e30;ld-linux-x86-64.so.2!_dl_catch_exception+0xa3;ld-linux-x86-64.so.2+0x29fd;ld-linux-x86-64.so.2+0x990a;syscall:pread64 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x251cf;ld-linux-x86-64.so.2+0x2e30;ld-linux-x86-64.so.2!_dl_catch_exception+0xa3;ld-linux-x86-64.so.2+0x29fd;ld-linux-x86-64.so.2+0x9da8;ld-linux-x86-64.so.2+0x17b78;ld-linux-x86-64.so.2+0xc7a4;syscall:openat 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x251cf;ld-linux-x86-64.so.2+0x2e30;ld-linux-x86-64.so.2!_dl_catch_exception+0xa3;ld-linux-x86-64.so.2+0x29fd;ld-linux-x86-64.so.2+0x9da8;ld-linux-x86-64.so.2+0x17b78;ld-linux-x86-64.so.2+0xc839;syscall:mmap 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x251cf;ld-linux-x86-64.so.2+0x2e30;ld-linux-x86-64.so.2!_dl_catch_exception+0xa3;ld-linux-x86-64.so.2+0x29fd;ld-linux-x86-64.so.2+0x9da8;ld-linux-x86-64.so.2+0x17b78;syscall:close 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x251cf;ld-linux-x86-64.so.2+0x2e30;ld-linux-x86-64.so.2!_dl_catch_exception+0xa3;ld-linux-x86-64.so.2+0x29fd;ld-linux-x86-64.so.2+0x9da8;ld-linux-x86-64.so.2+0x17b78;syscall:fstat 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x251cf;ld-linux-x86-64.so.2+0x2e30;ld-linux-x86-64.so.2!_dl_catch_exception+0xa3;ld-linux-x86-64.so.2+0x29fd;ld-linux-x86-64.so.2+0x9df2;ld-linux-x86-64.so.2+0x5b9c;syscall:openat 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x251cf;ld-linux-x86-64.so.2+0x2e30;ld-linux-x86-64.so.2!_dl_catch_exception+0xa3;ld-linux-x86-64.so.2+0x29fd;ld-linux-x86-64.so.2+0x9df2;syscall:pread64 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x251cf;ld-linux-x86-64.so.2+0x2e30;ld-linux-x86-64.so.2!_dl_catch_exception+0xa3;ld-linux-x86-64.so.2+0x29fd;ld-linux-x86-64.so.2+0x9df2;syscall:read 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x25499;syscall:mprotect 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x25543;syscall:mprotect 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x25682;syscall:mprotect 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x25693;syscall:getrandom 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x25693;syscall:prlimit64 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x256bb;syscall:munmap 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;ld-linux-x86-64.so.2+0x26338;ld-linux-x86-64.so.2+0x22df1;ld-linux-x86-64.so.2+0x14ff2;ld-linux-x86-64.so.2+0xc5d1;syscall:mmap 1\nld-linux-x86-64.so.2+0x222c8;ld-linux-x86-64.so.2+0x23461;ld-linux-x86-64.so.2+0x21d46;syscall:access 1\n"
+  },
+  "incremental": {
+    "first_report_s": 0.12248440800021854,
+    "rc": 0,
+    "leaf_counts": {
+      "write": 34,
+      "openat": 62,
+      "read": 61,
+      "close": 62,
+      "unlink": 30,
+      "clock_nanosleep": 30,
+      "fstat": 3,
+      "mmap": 8,
+      "pread64": 2,
+      "mprotect": 3,
+      "getrandom": 1,
+      "prlimit64": 1,
+      "munmap": 1,
+      "access": 1
+    },
+    "stderr": ""
+  },
+  "throughput": {
+    "baseline_wall_s": [
+      2.011469673999727,
+      2.017960412999855
+    ],
+    "traced_wall_s": [
+      2.0786851599996226,
+      2.101863840000078
+    ],
+    "baseline_median_s": 2.014715043499791,
+    "traced_median_s": 2.0902744999998504,
+    "throughput_ratio": 0.9638518976813502
+  },
+  "resources": {
+    "reason": "target-exited",
+    "at": "2026-12-10T09:15:09.965050778+08:00",
+    "elapsed_ms": 2095,
+    "events": 390,
+    "target_pid": 71780,
+    "target_threads": 0,
+    "target_rss_mb": 0,
+    "target_rss_delta_mb": -0.19140625,
+    "sampler_cpu_percent": 3.8172123186064164,
+    "sampler_rss_mb": 9.359375,
+    "traced_threads": 0
+  },
+  "detach": {
+    "metrics": {
+      "reason": "timeout",
+      "at": "2026-12-10T09:15:10.971884962+08:00",
+      "elapsed_ms": 1001,
+      "events": 117,
+      "target_pid": 71854,
+      "target_threads": 1,
+      "target_rss_mb": 2.0234375,
+      "target_rss_delta_mb": 1.82421875,
+      "sampler_cpu_percent": 1.9974468135467542,
+      "sampler_rss_mb": 7.85546875,
+      "traced_threads": 1
+    },
+    "target_pid": 71854,
+    "target_alive": true,
+    "tracer_pid": 0,
+    "state": "S",
+    "rss_before_mb": 2.0234375,
+    "rss_after_mb": 2.0234375,
+    "rss_delta_mb": 0.0
+  },
+  "checks": [
+    {
+      "name": "go_unit_tests",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "tracer_build",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fixture_build",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "coverage_100_percent",
+      "passed": true,
+      "detail": {
+        "counts": {
+          "write": 15,
+          "openat": 26,
+          "read": 25,
+          "close": 26,
+          "unlink": 12,
+          "clock_nanosleep": 12,
+          "fstat": 3,
+          "mmap": 8,
+          "pread64": 2,
+          "mprotect": 3,
+          "getrandom": 1,
+          "prlimit64": 1,
+          "munmap": 1,
+          "access": 1
+        },
+        "actual": {
+          "write": 15,
+          "openat": 26,
+          "read": 25,
+          "close": 26,
+          "unlink": 12,
+          "clock_nanosleep": 12,
+          "fstat": 3,
+          "mmap": 8,
+          "pread64": 2,
+          "mprotect": 3,
+          "getrandom": 1,
+          "prlimit64": 1,
+          "munmap": 1,
+          "access": 1,
+          "unlink_family": 12
+        },
+        "expected": {
+          "clock_nanosleep": 12,
+          "openat": 24,
+          "read": 12,
+          "write": 12,
+          "close": 24,
+          "unlink_family": 12
+        },
+        "ratio": 1.0
+      }
+    },
+    {
+      "name": "readable_path_within_10s",
+      "passed": true,
+      "detail": {
+        "wall_s": 0.6314832250000109,
+        "rc": 0
+      }
+    },
+    {
+      "name": "coverage_clock_latency",
+      "passed": true,
+      "detail": {
+        "counts": {
+          "write": 15,
+          "openat": 26,
+          "read": 25,
+          "close": 26,
+          "unlink": 12,
+          "clock_nanosleep": 12,
+          "fstat": 3,
+          "mmap": 8,
+          "pread64": 2,
+          "mprotect": 3,
+          "getrandom": 1,
+          "prlimit64": 1,
+          "munmap": 1,
+          "access": 1
+        },
+        "metrics": {
+          "reason": "target-exited",
+          "at": "2026-12-10T09:14:58.652076311+08:00",
+          "elapsed_ms": 622,
+          "events": 136,
+          "target_pid": 71574,
+          "target_threads": 0,
+          "target_rss_mb": 0,
+          "target_rss_delta_mb": -0.203125,
+          "sampler_cpu_percent": 4.817022215839916,
+          "sampler_rss_mb": 6.50390625,
+          "traced_threads": 0
+        }
+      }
+    },
+    {
+      "name": "incremental_report_within_10s",
+      "passed": true,
+      "detail": {
+        "first_report_s": 0.12248440800021854,
+        "rc": 0,
+        "counts": {
+          "write": 34,
+          "openat": 62,
+          "read": 61,
+          "close": 62,
+          "unlink": 30,
+          "clock_nanosleep": 30,
+          "fstat": 3,
+          "mmap": 8,
+          "pread64": 2,
+          "mprotect": 3,
+          "getrandom": 1,
+          "prlimit64": 1,
+          "munmap": 1,
+          "access": 1
+        }
+      }
+    },
+    {
+      "name": "throughput_at_least_90_percent",
+      "passed": true,
+      "detail": {
+        "ratio": 0.9638518976813502,
+        "baseline": 2.014715043499791,
+        "traced": 2.0902744999998504
+      }
+    },
+    {
+      "name": "sampler_cpu_at_most_15_percent",
+      "passed": true,
+      "detail": {
+        "reason": "target-exited",
+        "at": "2026-12-10T09:15:09.965050778+08:00",
+        "elapsed_ms": 2095,
+        "events": 390,
+        "target_pid": 71780,
+        "target_threads": 0,
+        "target_rss_mb": 0,
+        "target_rss_delta_mb": -0.19140625,
+        "sampler_cpu_percent": 3.8172123186064164,
+        "sampler_rss_mb": 9.359375,
+        "traced_threads": 0
+      }
+    },
+    {
+      "name": "sampler_rss_within_32_mb",
+      "passed": true,
+      "detail": {
+        "reason": "target-exited",
+        "at": "2026-12-10T09:15:09.965050778+08:00",
+        "elapsed_ms": 2095,
+        "events": 390,
+        "target_pid": 71780,
+        "target_threads": 0,
+        "target_rss_mb": 0,
+        "target_rss_delta_mb": -0.19140625,
+        "sampler_cpu_percent": 3.8172123186064164,
+        "sampler_rss_mb": 9.359375,
+        "traced_threads": 0
+      }
+    },
+    {
+      "name": "detach_leaves_target_running",
+      "passed": true,
+      "detail": {
+        "metrics": {
+          "reason": "timeout",
+          "at": "2026-12-10T09:15:10.971884962+08:00",
+          "elapsed_ms": 1001,
+          "events": 117,
+          "target_pid": 71854,
+          "target_threads": 1,
+          "target_rss_mb": 2.0234375,
+          "target_rss_delta_mb": 1.82421875,
+          "sampler_cpu_percent": 1.9974468135467542,
+          "sampler_rss_mb": 7.85546875,
+          "traced_threads": 1
+        },
+        "target_pid": 71854,
+        "target_alive": true,
+        "tracer_pid": 0,
+        "state": "S",
+        "rss_before_mb": 2.0234375,
+        "rss_after_mb": 2.0234375,
+        "rss_delta_mb": 0.0
+      }
+    },
+    {
+      "name": "post_shutdown_rss_delta_within_32_mb",
+      "passed": true,
+      "detail": {
+        "metrics": {
+          "reason": "timeout",
+          "at": "2026-12-10T09:15:10.971884962+08:00",
+          "elapsed_ms": 1001,
+          "events": 117,
+          "target_pid": 71854,
+          "target_threads": 1,
+          "target_rss_mb": 2.0234375,
+          "target_rss_delta_mb": 1.82421875,
+          "sampler_cpu_percent": 1.9974468135467542,
+          "sampler_rss_mb": 7.85546875,
+          "traced_threads": 1
+        },
+        "target_pid": 71854,
+        "target_alive": true,
+        "tracer_pid": 0,
+        "state": "S",
+        "rss_before_mb": 2.0234375,
+        "rss_after_mb": 2.0234375,
+        "rss_delta_mb": 0.0
+      }
+    }
+  ],
+  "all_gates_passed": true
+}
