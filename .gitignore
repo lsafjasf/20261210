@@ -1,0 +1,6 @@
+/.gocache/
+/.gotmp/
+/.acceptance-run/
+/.acceptance-quick/
+/rangeaccept
+*.test
