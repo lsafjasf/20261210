@@ -1,0 +1,4 @@
+/snapstore
+/.tmp/
+__pycache__/
+*.pyc
